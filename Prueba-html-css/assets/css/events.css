@@ -1,0 +1,67 @@
+.events_container{
+    padding: 80px 5%;
+    background: var(--negro);
+    text-align: center;
+}
+
+.events_container h2{
+    font-family: var(--fuente1);
+    font-size:  2.2rem;
+    letter-spacing: 3px;
+    color: var(--rojo-oscuro);
+    margin-top: 36px;
+}
+
+.events_container table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.events_container thead tr{
+    background: var(--rojo-oscuro);
+    color: var(--negro);
+}
+
+.events_container th, .events_container td{
+    padding: 14px 20px;
+    text-align: left;
+    border-radius: 1px solid rgba(147, 7, 7, 0.07);
+}
+
+.events_container th{
+    font-family: var(--fuente1);
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+.events_container tbody tr{
+    background: var(--gris-oscuro);
+}
+
+.events_container td button{
+    border: none;
+    background: var(--rojo-oscuro);
+    color: var(--negro);
+    padding: 5px 30px;
+    border-radius: 10px;
+    font-family: var(--fuente1);
+    transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.events_container td button:hover{
+    background: var(--negro);
+    color: var(--rojo-oscuro);
+    transform: translateY(-2px);
+}
+
+
+
+.events_container tbody tr:nth-child(even){
+    background: rgba(65, 52, 52, 0.737); 
+}
+
+.events_container tbody tr:hover{
+    background: rgb(218, 21, 21);
+    color: var(--negro);
+}
