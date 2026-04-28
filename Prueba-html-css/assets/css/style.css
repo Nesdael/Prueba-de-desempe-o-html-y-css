@@ -17,7 +17,6 @@ html{
 }
 
 body{
-    font-family: "";
     background-color: var(--negro);
     color:  var(--blanco);
     line-height: 1.6;
@@ -55,7 +54,7 @@ a{
         right: 0;
         background: rgba(5, 6, 15, 0.97);
         padding: 20px;
-        border-bottom: 2px solid var(--dorado);
+        border-bottom: 2px solid var(--rojo-oscuro);
     }
 
     #nav-menu.activo {

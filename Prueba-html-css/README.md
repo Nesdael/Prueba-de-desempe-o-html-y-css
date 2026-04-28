@@ -12,22 +12,21 @@ Prueba-html-css/
 ├── index.html              ← Home page
 ├── README.md               ← Project documentation
 │
-├── JS/
-│   └── script.js           ← Hamburger menu (toggle active class)
-│
-├── css/
-│   ├── styles.css          ← Main sheet — imports all CSS
-│   ├── root.css            ← Global variables: colors, fonts, radii
-│   ├── header.css          ← Fixed navigation bar with backdrop filter
-│   ├── hero.css            ← Full-screen welcome section
-│   ├── events.css          ← Table of upcoming dates by city
-│   ├── about.css           ← "About me" section and list of experiences
-│   ├── multimedia.css      ← Photo gallery with zoom hover effect and grid
-│   ├── footer.css          ← Footer with 4-column grid
-│
 └── assets/
     ├── images/             ← Images of the band and concerts
     └── icons/              ← social media icons and main logo
+    ├── JS/
+    │   └── script.js           ← Hamburger menu (toggle active class)
+    │
+    ├── css/
+    │   ├── styles.css          ← Main sheet — imports all CSS
+    │   ├── root.css            ← Global variables: colors, fonts, radii
+    │   ├── header.css          ← Fixed navigation bar with backdrop filter
+    │   ├── hero.css            ← Full-screen welcome section
+    │   ├── events.css          ← Table of upcoming dates by city
+    │   ├── about.css           ← "About me" section and list of experiences
+    │   ├── multimedia.css      ← Photo gallery with zoom hover effect and grid
+    │   ├── footer.css          ← Footer with 4-column grid
 ```
 
 ---
@@ -36,7 +35,7 @@ Prueba-html-css/
 
 | Sección | Selector | Descripción |
 |---|---|---|
-| Header | `.barra-superior` | Fixed navigation with `position: fixed` and blur effect |
+| Header | `.header` | Fixed navigation with `position: fixed` and blur effect |
 | Hero | `#hero` | Full screen with gradient background + image and CTA button |
 | Eventos | `#events` | Table with upcoming dates in Madrid, Barcelona and Valencia |
 | Experiencias | `#about` | Image + text + two-column list |
@@ -51,17 +50,17 @@ Prueba-html-css/
 
 | CSS Variables | Value |
 |---|---|
-|`--black` | `#0b0b0f` |
-|`--white` | `#f5f5f5` |
-|`--dark-red` | `#470000` |
-|`--gray` | `#a0a4c0` |
-|`--dark-gray` | `#191717` |
-|`--pastel-red` | `#7A2727` |
+|`--negro` | `#0b0b0f` |
+|`--blanco` | `#f5f5f5` |
+|`--rojo-oscuro` | `#470000` |
+|`--gris` | `#a0a4c0` |
+|`--gris-oscuro` | `#191717` |
+|`--rojo-oscuro`| `#7A2727` |
 
 ### Typography
 | CSS Variables | Font |
 |---|---|---|
-|`--font1` | "Dining Room", serif |
+|`--fuente1` | "Eater", serif |
 
 > Fonts are loaded from **Google Fonts**. The link is included in the `<head>` section of `index.html`. An internet connection is required.
 
@@ -79,7 +78,7 @@ Defined in `media.css` with two breakpoints:
 
 ---
 
-## ⚙️ JavaScript — Hamburger Menu (`script.js`)
+## ⚙️ JavaScript — Hamburger Menu (`main.js`)
 
 This script handles the opening and closing of the menu in the mobile version:
 
@@ -89,7 +88,7 @@ This script handles the opening and closing of the menu in the mobile version:
 4. Automatically closes any menu link when it is clicked
 
 ```js
-const boton = document.getElementById('hamburguesa');
+const boton = document.getElementById('menu-toggle');
 const menu = document.getElementById('nav-menu');
 
 boton.addEventListener('click', () => {

@@ -34,7 +34,7 @@ footer {
 }
 
 .footer-enlaces ul li a:hover { 
-    color: var(--dorado); 
+    color: var(--rojo-oscuro); 
     text-decoration: underline;
 }
 
