@@ -68,13 +68,11 @@ Prueba-html-css/
 
 ## 📱 Responsive Design
 
-Defined in `media.css` with two breakpoints:
+Defined in `style.css` with one breakpoint:
 
 | Breakpoint | Device | Main Changes |
-
 |---|---|---|
-
-`max-width: 768px` | Mobile | Active hamburger menu, grids to 2–3 columns, footer to 2 columns, header changes to `position: relative` |
+| `max-width: 768px` | Mobile | Active toggle menu (`#menu-toggle`), grids to 2–3 columns, footer to 2 columns, nav menu hidden by default |
 
 ---
 
